@@ -7,7 +7,7 @@
 
 # Mapping de las observaciones horarias de calidad del aire (P2).
 # Requiere que el CSV tenga las columnas EstacionId y FechaHoraId
-# (se añaden en OpenRefine con observaciones-ids-operations.json).
+# (se añaden en OpenRefine con openrefine/observaciones-id-operations.json).
 # Las celdas vacías no generan triples: Morph-KGC las ignora por defecto.
 
 <#Observacion>
@@ -24,7 +24,7 @@
   # Etiqueta legible (la autoevaluación exige un label en cada individuo)
   rr:predicateObjectMap [
     rr:predicate rdfs:label ;
-    rr:objectMap [ rr:template "{Estacion} {FechaHora}" ; rr:termType rr:Literal ]
+    rr:objectMap [ rr:template "{Estacion} {FechaHora}" ; rr:termType rr:Literal ; rr:datatype xsd:string ]
   ] ;
 
   # Enlace a la estación: mismo patrón de URI que usa P1 en estaciones
