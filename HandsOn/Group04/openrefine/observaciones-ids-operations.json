@@ -10,7 +10,7 @@
     "onError": "set-to-blank",
     "newColumnName": "EstacionId",
     "columnInsertIndex": 8,
-    "description": "Crear EstacionId  para construir las URIs de estaciones y observaciones"
+    "description": "Crear EstacionId para construir las URIs de estaciones y observaciones"
   },
   {
     "op": "core/column-addition",
@@ -25,8 +25,4 @@
     "columnInsertIndex": 7,
     "description": "Crear FechaHoraId (2021-07-03T14-00) para la URI de la observación, sin ':' que se codificaría como %3A"
   }
-<<<<<<< HEAD
 ]
-=======
-]
->>>>>>> 9366ea26970fccdd2b5ce702b1910d528911dbe6
