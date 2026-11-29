@@ -25,4 +25,8 @@
     "columnInsertIndex": 7,
     "description": "Crear FechaHoraId (2021-07-03T14-00) para la URI de la observación, sin ':' que se codificaría como %3A"
   }
+<<<<<<< HEAD
 ]
+=======
+]
+>>>>>>> 9366ea26970fccdd2b5ce702b1910d528911dbe6

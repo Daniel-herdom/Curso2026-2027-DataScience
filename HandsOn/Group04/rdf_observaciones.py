@@ -15,8 +15,6 @@ from pathlib import Path
 import morph_kgc
 import pandas as pd
 
-# Trabajar siempre desde la carpeta donde está este script (Group04),
-# da igual desde qué carpeta se lance en la terminal
 os.chdir(Path(__file__).resolve().parent)
 
 CSV = Path("csv/contaminacion-updated.csv")
@@ -32,7 +30,7 @@ PREFIXES = {
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
 }
 
-# dtype=str: no dejar que pandas convierta "27.0" en 27 ni toque las fechas
+
 df = pd.read_csv(CSV, dtype=str)
 TMP.mkdir(exist_ok=True)
 OUT.mkdir(exist_ok=True)
@@ -42,7 +40,6 @@ for estacion, filas in df.groupby("EstacionId"):
     csv_estacion = TMP / f"{estacion}.csv"
     filas.to_csv(csv_estacion, index=False)
 
-    # Mismo mapping, apuntando al CSV de esta estación
     mapping_estacion = TMP / f"{estacion}.rml"
     mapping_estacion.write_text(
         mapping_text.replace(f'"./{CSV.as_posix()}"', f'"./{csv_estacion.as_posix()}"'),
@@ -61,4 +58,3 @@ mappings={mapping_estacion.as_posix()}
         g.bind(p, ns)
     destino = OUT / f"observaciones-{estacion}.ttl"
     g.serialize(destination=str(destino), format="turtle")
-    print(f"{destino}: {len(g)} triples")
