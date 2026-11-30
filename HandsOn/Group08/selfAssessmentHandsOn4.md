@@ -1,3 +1,9 @@
+**Nombre del Proyecto:** Aplicación de Gastronomía en Madrid
+
+**Grupo:** Group08
+
+**Miembros del grupo:** Yaoyao Ji, Jiamin Wang, Erika He, Siyue Chen, Xinru Wu
+
 # Hands-On Assignment 4
 
 ## 1. ¿Qué hemos hecho en esta cuarta práctica?
@@ -22,10 +28,11 @@ Por último, hemos tenido que configurar Morph-KGC y comprobar que los datos gen
 
 ## 3. Archivos entregados
 
-- Archivos RML con las reglas de transformación.
-- Archivo YML con las reglas de transformación del dataset de barrios.
-- Archivos RDF en formato N-Triples (.nt).
-- `selfAssessmentHandsOn4.md`
+- barrio_mapping.rml
+- mercados.rml
+- barrio_yarrml.yaml
+- mercados-barrios.nt
+- selfAssessmentHandsOn4.md
 
 Los archivos RML y YML contienen las reglas de transformación, mientras que los archivos N-Triples contienen los datos RDF generados a partir de nuestros datasets.
 
