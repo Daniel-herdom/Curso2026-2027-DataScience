@@ -12,7 +12,7 @@ En esta cuarta práctica hemos trabajado con RML para transformar nuestros datas
 
 Hemos definido las reglas de transformación siguiendo la ontología desarrollada en la segunda práctica, estableciendo las clases, propiedades, tipos de datos y URI correspondientes a cada recurso.
 
-Para realizar los mappings, hemos utilizado dos métodos diferentes. En el caso del dataset de barrios, hemos escrito las reglas utilizando YARRRML y posteriormente hemos empleado la herramienta Matey para convertirlas a RML. En el caso del dataset de mercados, hemos escrito directamente las reglas RML con sintaxis Turtle utilizando Visual Studio Code.
+Para realizar los mappings, hemos utilizado dos métodos diferentes. En el caso del dataset de barrio, hemos escrito las reglas utilizando YARRRML y posteriormente hemos empleado la herramienta Matey para convertirlas a RML. En el caso del dataset de mercados-updated, hemos escrito directamente las reglas RML con sintaxis Turtle utilizando Visual Studio Code.
 
 Además, hemos relacionado los mercados con sus respectivos barrios y los barrios con sus distritos. Para realizar la transformación hemos utilizado Morph-KGC, obteniendo los datos RDF a partir de nuestros datasets.
 
