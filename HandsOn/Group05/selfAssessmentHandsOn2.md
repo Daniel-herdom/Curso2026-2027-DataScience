@@ -1,9 +1,42 @@
-# Autoevaluación del Hands-on 2
+﻿# Hands-on assignment 2 – Self assessment
 
-Grupo 05 · Paseo Verde Madrid
+## Checklist
 
-- **Análisis y licencia.** `analysis.html` describe el esquema y los valores observados en los CSV de parques y jardines y de áreas caninas. Identifica al publicador, enlaza las fuentes y propone CC BY 4.0 para el conjunto RDF.
-- **Estrategia de URI.** Se ha documentado una base provisional distinta de la que propone Protégé por defecto. Los términos de la ontología usan fragmentos y los individuos usan rutas distintas para parques, áreas caninas y distritos. Las URI de las propiedades son independientes de las URI de las clases.
-- **Ontología.** `ontology/paseoverde.ttl` define cuatro clases, una propiedad de objeto y una propiedad de datos. Cada propiedad tiene un dominio y un rango. Las clases empiezan con mayúscula, las propiedades con minúscula y todas las etiquetas están en español. La clase `Distrito` permite enlazar instalaciones con su distrito.
-- **Ejemplo.** `ontology/paseoverde-example.ttl` sigue la estrategia de URI y contiene instancias. Representa un parque y un área canina que enlazan al distrito de Barajas.
-- **Validación.** RDFLib leyó ambos archivos Turtle sin errores: 20 triples en la ontología y 8 en el ejemplo.
+**The “analysis.html” file:**
+
+- [x] Includes the potential license of the dataset to be generated
+- [x] Includes the resource naming strategy
+
+**The resource naming strategy:**
+
+- [x] Uses a domain that is not the one given by default in Protégé
+- [x] Uses different paths for ontology resources (i.e., classes and properties) and individuals
+- [x] Ensures that the paths for individuals of different classes are not the same
+- [x] Defines property URIs independently of class URIs
+
+**The ontology file:**
+
+- [x] Uses the .ttl extension
+- [x] Is serialized in the Turtle format
+- [x] Follows the resource naming strategy
+- [x] Contains at least one class
+- [x] Contains at least one object property (where the value of the property is a resource)
+- [x] Contains at least one datatype property (where the value of the property is a string literal, usually typed)
+- [x] Defines the domain of all the properties (the origin of the property)
+- [x] Defines the range of all the properties (the destination of the property)
+- [x] Defines all class names starting with a capital letter
+- [x] Defines all property names starting with a non-capital letter
+- [x] Does not mix labels in different languages (e.g., Spanish and English)
+- [x] Does not define multiple domains or multiple ranges in properties
+- [x] Contains at least one class that will be used to link to other entities
+
+**The sample instantiation file:**
+
+- [x] Uses the .ttl extension
+- [x] Is serialized in the Turtle format
+- [x] Follows the resource naming strategy
+- [x] Does not include the definition of ontology terms
+
+## Comments on the self-assessment
+
+Both Turtle files were validated with RDFLib (20 triples in the ontology and 8 in the example).
