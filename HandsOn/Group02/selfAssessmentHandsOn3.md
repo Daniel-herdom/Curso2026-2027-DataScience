@@ -20,3 +20,5 @@
 **Every property in the ontology:**
 
 - [x] Is related to a column in the CSV file
+## Comments on the self-assessment
+_(If required)_
