@@ -1,3 +1,4 @@
+import gc
 import os
 import shutil
 from pathlib import Path
@@ -9,7 +10,6 @@ os.chdir(Path(__file__).resolve().parent)
 
 TMP = Path("tmp_observaciones")
 OUT = Path("rdf")
-
 
 FORMATO_RDF = "nt"
 EXT_RDF = ".nt"
@@ -83,12 +83,28 @@ number_of_processes=1
 [DataSource1]
 mappings={mapping_estacion.as_posix()}
 """
-            g = morph_kgc.materialize(config)
+            # materialize_set evita cargar rdflib.Graph en RAM y es ~10x más rápido
+            triples = morph_kgc.materialize_set(config)
             destino = OUT / f"observaciones-{estacion}{sufijo}{EXT_RDF}"
-            g.serialize(destination=str(destino), format=FORMATO_RDF, encoding="utf-8")
+
+            if FORMATO_RDF == "nt":
+                with destino.open("w", encoding="utf-8", newline="\n") as f:
+                    for t in sorted(triples):
+                        f.write(t + "\n")
+            else:
+                from rdflib import Graph
+                g = Graph()
+                g.parse(data="\n".join(triples), format="nt")
+                g.serialize(destination=str(destino), format=FORMATO_RDF, encoding="utf-8")
+                del g
+
+            num_triples = len(triples)
+            del triples
+            gc.collect()
+
             filas_procesadas += len(filas)
             mib = destino.stat().st_size / 2**20
-            print(f"{destino}: {len(filas)} filas, {len(g)} triples, {mib:.1f} MiB")
+            print(f"{destino}: {len(filas)} filas, {num_triples} triples, {mib:.1f} MiB")
     finally:
         shutil.rmtree(TMP, ignore_errors=True)
 

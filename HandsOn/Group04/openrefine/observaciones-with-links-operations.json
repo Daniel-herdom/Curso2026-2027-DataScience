@@ -25,10 +25,10 @@
       "mode": "row-based"
     },
     "baseColumnName": "Estacion",
-    "expression": "grel:if(cell.recon.match != null, \"http://www.wikidata.org/entity/\" + cell.recon.match.id, \"\")value",
+    "expression": "grel:if(cell.recon.match != null, \"http://www.wikidata.org/entity/\" + cell.recon.match.id, \"\")",
     "onError": "set-to-blank",
     "newColumnName": "EstacionWikidataURI",
     "columnInsertIndex": 9,
-    "description": "Create column EstacionWikidataURI at index 9 based on column Estacion using expression grel:if(cell.recon.match != null, \"http://www.wikidata.org/entity/\" + cell.recon.match.id, \"\")value"
+    "description": "Create column EstacionWikidataURI at index 9 based on column Estacion using expression grel:if(cell.recon.match != null, \"http://www.wikidata.org/entity/\" + cell.recon.match.id, \"\")"
   }
 ]
