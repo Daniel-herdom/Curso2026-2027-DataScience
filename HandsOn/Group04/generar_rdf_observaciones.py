@@ -90,7 +90,7 @@ mappings={mapping_estacion.as_posix()}
             if FORMATO_RDF == "nt":
                 with destino.open("w", encoding="utf-8", newline="\n") as f:
                     for t in sorted(triples):
-                        f.write(t + "\n")
+                        f.write(t + " .\n")
             else:
                 from rdflib import Graph
                 g = Graph()
