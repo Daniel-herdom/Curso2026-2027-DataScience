@@ -7,4 +7,4 @@
 - [X] Has at least one owl:sameAs property that links to another dataset
 
 ## Comments on the self-assessment
-_(If required)_
+In the observation files, the owl:sameAs statements link the pollutant resources to Wikidata. Observation triples do not reference those pollutant URIs directly.
