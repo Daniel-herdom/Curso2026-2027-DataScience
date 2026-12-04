@@ -2,24 +2,23 @@
 
 ## Checklist
 
-**Data import:**
+**Every resource described in the CSV file:**
 
-- [x] The selected BiciMAD dataset has been imported into OpenRefine.
+- [x] Has a unique identifier in a column (not an auto-increased integer)
+- [x] Is related to a class in the ontology
 
-**Data analysis and cleaning:**
+**Every class in the ontology:**
 
-- [x] The dataset has been analysed to identify possible errors and inconsistencies.
-- [x] Data cleaning operations have been performed using OpenRefine.
-- [x] Redundant information has been removed.
-- [x] Text values and coordinates have been normalized.
-- [x] Data values have been transformed to facilitate RDF generation.
+- [x] Is related to a resource described in the CSV file
 
-**Deliverables:**
+**Every column in the CSV file:**
 
-- [x] The OpenRefine operations have been exported to a JSON file.
-- [x] The updated dataset has been exported to a CSV file.
-- [x] The JSON file is included in the `openrefine` directory.
-- [x] The updated CSV file is included in the `csv` directory.
-- [x] The self-assessment file is included in the root of the group directory.
+- [x] Is trimmed
+- [x] Is properly encoded (e.g., dates, booleans)
+- [x] Is related to a property in the ontology
 
+**Every property in the ontology:**
+
+- [x] Is related to a column in the CSV file
 ## Comments on the self-assessment
+_(If required)_
